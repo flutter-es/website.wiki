@@ -13,3 +13,5 @@ Empieza por seguir las instrucciones de nuestro README en español [aquí](https
 
 _**SÉ BIENVENIDO.**_
 
+Ayudanos, [aquí](https://github.com/flutter-es/website/wiki/Como-colaborar) puedes ver como.
+
