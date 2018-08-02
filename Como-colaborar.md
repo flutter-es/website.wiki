@@ -27,7 +27,7 @@
 
 14. Es conveniente eliminar la rama creada una vez realizado el merge.
 
-**Transcurridos unos 10 o 15 minutos Travis CI hará su magía y los cambios aparecerán publicados en nuestra web **
+**Transcurridos unos 10 o 15 minutos Travis CI hará su magia y los cambios aparecerán publicados en nuestra web**
 
 ## [Flutter-es](https://flutter-es.firebaseapp.com/)
 
