@@ -1,0 +1,15 @@
+# Bienvenido al proyecto de traducción del sitio web de [Flutter](flutter.io).
+
+> Si piensas que Flutter es un mágnifico framework para realizar aplicaciones móviles y lo ves como una opción de futuro como desarrollador.
+
+> Si consideras que la comunidad hispano-hablante merece tener toda la información oficial en la lengua de Cervantes.
+> Anímate y colabora con nosotros.
+
+Puedes unirte a la comunidad hispana de Flutter en: [nuestro canal de telegram](https://t.me/flutter_dart_spanish)
+
+Esta abierto la incorporación de colaboradores directos, contacta con @twinber en telegram o por mail a [flutter.dev.es@gmail.com](mailto:flutter.dev.es@gmail.com)
+
+Empieza por seguir las instrucciones de nuestro README en español [aquí](https://github.com/flutter-es/website/tree/master/es_ES/).
+
+_**SÉ BIENVENIDO.**_
+
