@@ -28,6 +28,8 @@
 1. Antes de enviarlo, ejecuta el enlace de validación:<br>
 `rake checklinks`
 
+1. Haz `git commit -a -m “descripción de los cambios”.
+
 1. Haz `git push origin nombredelarama` para subir la rama con los cambios al repositorio.
 
 1. Crea un pull request [aquí](https://github.com/flutter/website/compare/master...flutter-es:master), asegúrate de elegir en `base: master` en lugar de `base fork:flutter/website` y en `compare:` la rama que acabas de subir. **NOTA: para que el pull request temine cerrando el issue creado agrega en la descripción del mismo close #333 (donde 333 es el numero asignado al issue)**
