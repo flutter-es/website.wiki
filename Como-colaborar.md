@@ -28,7 +28,7 @@
 1. Antes de enviarlo, ejecuta el enlace de validación:<br>
 `rake checklinks`
 
-1. Haz `git commit -a -m “descripción de los cambios”.
+1. Haz `git commit -a -m “descripción de los cambios”`.
 
 1. Haz `git push origin nombredelarama` para subir la rama con los cambios al repositorio.
 
