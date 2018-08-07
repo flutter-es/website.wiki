@@ -8,7 +8,7 @@
 `bundle install`
     * En macOS, si encuentra errores mientras se contruyen las extensiones nativas de Ruby, vea [Instalación de Nokogiri](http://www.nokogiri.org/tutorials/installing_nokogiri.html#mac_os_x) para consejos sobre solución de problemas.
     * En windows si encuentra problemas recomendamos hacer la instalación desde la consola de ubuntu integrada.
-1. Solicita ser colaborador (ver como en [Wiki Home](https://github.com/flutter-es/website/wik ))
+1. Solicita ser colaborador (ver como en [Wiki Home](https://github.com/flutter-es/website/wiki ))
 
 1. Elige una página que no exista en la carpeta es_ES para traducir. (cada página es un fichero .md)
 
