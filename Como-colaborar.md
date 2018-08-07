@@ -21,7 +21,7 @@
 
 1. Ubícate (sino lo estás) en la rama recién creada.
 
-1. Copia el fichero que vas a traducir dentro de la carpeta es_ES.
+1. Copia el fichero que vas a traducir dentro de la carpeta es_ES, incluido la carpeta si no está en el ráiz. (En algunos casos también tendrán assets que copiar).
 
 1. Haz las modificaciones en el fichero copiado , siempre dentro de la rama creada.
 
