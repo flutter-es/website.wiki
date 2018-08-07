@@ -1,4 +1,4 @@
-## Como traductor
+## Configuración inicial
 1.  Instálate el repositorio en local y hazlo funcionar:
     1. Asegúrate de tener [Ruby](https://www.ruby-lang.org/en/documentation/installation/) instalado; necesitas la versión 2.4.3 o superior:<br>
     1. Asegúrate de tener [Bundler](http://bundler.io/) instalado; si no se instala así:<br>
@@ -9,6 +9,8 @@
     * En macOS, si encuentra errores mientras se contruyen las extensiones nativas de Ruby, vea [Instalación de Nokogiri](http://www.nokogiri.org/tutorials/installing_nokogiri.html#mac_os_x) para consejos sobre solución de problemas.
     * En windows si encuentra problemas recomendamos hacer la instalación desde la consola de ubuntu integrada.
 1. Solicita ser colaborador (ver como en [Wiki Home](https://github.com/flutter-es/website/wiki ))
+
+## Como traducir
 
 1. Elige un issue que no esté asignado y asígnatelo,  el título del issue refleja la ubicación del archivo en inglés
 
@@ -48,7 +50,7 @@
 
 ## [Flutter-es](https://flutter-es.firebaseapp.com/)
 
-## Como revisor
+## Como revisar
 
 1. Solicita ser colaborador (ver como en [Wiki Home](https://github.com/flutter-es/website/wiki ))
 
