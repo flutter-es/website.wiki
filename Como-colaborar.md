@@ -50,6 +50,6 @@
 
 ## Como revisor
 
-1. Solicita ser colaborador (ver como en [Wiki Home](https://github.com/flutter-es/website/wik ))
+1. Solicita ser colaborador (ver como en [Wiki Home](https://github.com/flutter-es/website/wiki ))
 
 1. Pasaté por nuestros  [Pull Request](https://github.com/flutter-es/website/pulls) y revisa la traducción que quieras en busca de errores ortográficos o para dar una versión mas ajustada de la misma. 
