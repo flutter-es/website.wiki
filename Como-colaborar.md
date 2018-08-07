@@ -11,6 +11,7 @@
 1. Solicita ser colaborador (ver como en [Wiki Home](https://github.com/flutter-es/website/wiki ))
 
 ## Como traducir
+1. Echa un vistazo al progreso del trabajo en https://github.com/flutter-es/website/milestones
 
 1. Elige un issue que no esté asignado y asígnatelo,  el título del issue refleja la ubicación del archivo en inglés
 
