@@ -10,31 +10,29 @@
     * En windows si encuentra problemas recomendamos hacer la instalación desde la consola de ubuntu integrada.
 1. Solicita ser colaborador (ver como en [Wiki Home](https://github.com/flutter-es/website/wiki ))
 
-1. Elige una página que no exista en la carpeta es_ES para traducir. (cada página es un fichero .md)
+1. Elige un issue que no esté asignado y asígnatelo,  el título del issue refleja la ubicación del archivo en inglés
 
-1. Crea un issue [aquí](https://github.com/flutter-es/website/issues/new) con un nombre descriptivo, algo como "traducción de nombredelapagina.md"
+1. Actualiza tu rama master `git pull` (estando en la rama master).
 
-1. Asígnate la tarea en la misma página de creación del issue a la izquierda (Assignees)
+1. Crea una rama con el nombre del issue sustituyendo las '/' por '_', por ejemplo `git branch widgets_styling`
 
-1. Asigna el issue al proyecto "Proyecto de traducción de flutter " en Projects, para así poder hacer el seguimiento automatizado de To Dos en [Proyecto de traducción](https://github.com/flutter-es/website/projects/1)
+1. Ubícate (sino lo estás) en la rama recién creada.
 
-1. Actualiza tu rama master `git pull` estando en la rama master.
+1. Copia el fichero que vas a traducir dentro de la carpeta es_ES.
 
-1. Crea una rama con un nombre adecuado `git branch traducción_nombredepagina`
+1. Haz las modificaciones en el fichero copiado , siempre dentro de la rama creada.
 
-1. Copia el fichero que vas a traducir dentro de la carpeta es_ES y haz las modificaciones en la rama creada.
+1. Prueba tus cambios ejecutando el sitio localmente, comprueba también el responsive:<br>
+`bundle exec jekyll serve`
 
-1. Prueba tus cambios ejecutando el sitio localmente:<br>
-`bundle exec jekyll serve` (o `jekyll serve -w --force_polling`)
-
-1. Antes de enviarlo, ejecuta el enlace de validación:<br>
+1. Antes de darla por terminada, ejecuta el la validación de enlaces:<br>
 `rake checklinks`
 
-1. Haz `git commit -a -m “descripción de los cambios”`.
+1. Haz `git commit -a -m “traducción de nombre_de_la_rama”`.
 
-1. Haz `git push origin nombredelarama` para subir la rama con los cambios al repositorio.
+1. Haz `git push origin nombre_de_la_rama` para subir la rama con los cambios al repositorio.
 
-1. Crea un pull request [aquí](https://github.com/flutter/website/compare/master...flutter-es:master), asegúrate de elegir en `base: master` en lugar de `base fork:flutter/website` y en `compare:` la rama que acabas de subir. **NOTA: para que el pull request temine cerrando el issue creado agrega en la descripción del mismo close #333 (donde 333 es el numero asignado al issue)**
+1. Crea un pull request [aquí](https://github.com/flutter/website/compare/master), eligiendo en `compare:` la rama que acabas de subir. **NOTA: para que el pull request termine cerrando el issue agrega en la descripción del mismo close #333 (donde 333 es el numero asignado al issue)**
 
 1. Agrega el pull request al proyecto "Proyecto de traducción de flutter"
 
@@ -45,6 +43,8 @@
 1. Es conveniente eliminar la rama creada una vez realizado el merge.
 
 **Transcurridos unos 10 o 15 minutos Travis CI hará su magia y los cambios aparecerán publicados en nuestra web**
+
+> IMPORTANTE: nunca incluyas en tu rama más ficheros que los necesarios para traducir el issue elegido, tampoco hagas merge de la rama master a tu rama. Si por algún motivo tu PR da un error de build de Travis CI coméntalos por nuestros canales de la comunidad para ver que ocurre.
 
 ## [Flutter-es](https://flutter-es.firebaseapp.com/)
 
