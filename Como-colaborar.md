@@ -34,7 +34,7 @@
 
 1. Haz `git push origin nombre_de_la_rama` para subir la rama con los cambios al repositorio.
 
-1. Crea un pull request [aquí](https://github.com/flutter/website/compare/master), eligiendo en `compare:` la rama que acabas de subir. **NOTA: para que el pull request termine cerrando el issue agrega en la descripción del mismo close #333 (donde 333 es el numero asignado al issue)**
+1. Crea un pull request [aquí](https://github.com/flutter-es/website/compare/master), eligiendo en `compare:` la rama que acabas de subir. **NOTA: para que el pull request termine cerrando el issue agrega en la descripción del mismo close #333 (donde 333 es el numero asignado al issue)**
 
 1. Agrega el pull request al proyecto "Proyecto de traducción de flutter"
 
