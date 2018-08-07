@@ -18,6 +18,8 @@
 
 1. Asigna el issue al proyecto "Proyecto de traducción de flutter " en Projects, para así poder hacer el seguimiento automatizado de To Dos en [Proyecto de traducción](https://github.com/flutter-es/website/projects/1)
 
+1. Actualiza tu rama master `git pull` estando en la rama master.
+
 1. Crea una rama con un nombre adecuado `git branch traducción_nombredepagina`
 
 1. Copia el fichero que vas a traducir dentro de la carpeta es_ES y haz las modificaciones en la rama creada.
