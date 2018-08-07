@@ -43,7 +43,7 @@
 
 1. Cuando al menos 2 colaboradores hayan aceptado los cambios, se podrá hacer merge a la rama master e integrar la traducción.
 
-1. Es conveniente eliminar la rama creada una vez realizado el merge.
+1. Borra la rama en creada en github una vez realizado el merge.
 
 **Transcurridos unos 10 o 15 minutos Travis CI hará su magia y los cambios aparecerán publicados en nuestra web**
 
