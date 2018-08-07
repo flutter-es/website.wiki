@@ -5,7 +5,13 @@
 > Si consideras que la comunidad hispano-hablante merece tener toda la información oficial en la lengua de Cervantes.
 > Anímate y colabora con nosotros.
 
-Puedes unirte a la comunidad hispana de Flutter en: [nuestro canal de telegram](https://t.me/flutter_dart_spanish)
+Puedes unirte a la comunidad hispana de Flutter en: 
+* [Nuestro canal de telegram](https://t.me/flutter_dart_spanish)
+
+* [Nuestro espacio de trabajo en slack](https://flutterdevsenespanol.slack.com) dentro del cual tenemos el canal #traducción donde tratar preferentemente los asuntos relacionados con este repositorio
+
+* Síguenos en twitter [flutterES](https://twitter.com/EsFlutter)
+
 
 Esta abierto la incorporación de colaboradores directos, contacta con @twinber en telegram o por mail a [flutter.dev.es@gmail.com](mailto:flutter.dev.es@gmail.com)
 
