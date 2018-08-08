@@ -25,13 +25,13 @@
 
 1. Haz las modificaciones en el fichero copiado , siempre dentro de la rama creada.
 
+1. Haz `git commit -a -m “traducción de nombre_de_la_rama ...”`.
+
 1. Prueba tus cambios ejecutando el sitio localmente, comprueba también el responsive:<br>
 `bundle exec jekyll serve`
 
 1. Antes de darla por terminada, ejecuta el la validación de enlaces:<br>
 `rake checklinks`
-
-1. Haz `git commit -a -m “traducción de nombre_de_la_rama”`.
 
 1. Haz `git push origin nombre_de_la_rama` para subir la rama con los cambios al repositorio.
 
