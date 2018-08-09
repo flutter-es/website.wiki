@@ -17,6 +17,7 @@ Término| Traducción | Observaciones
 *release* | _no traducir_
 *Hot reload* | _no traducir_
 *Widget* | _no traducir_
+*Material Design* | _no traducir_
 
 
 
