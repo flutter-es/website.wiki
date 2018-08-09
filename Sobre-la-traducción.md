@@ -2,9 +2,19 @@ Algunos consejos para una mejor traducción
 
 * Usa un español neutro, evita usar localismos
 
-* Instala en tu editor algún plugin de corrección automática
+* Instala en tu editor algún plugin de verificación ortográfica en español 
 
-* No traduzcas “jerga” informática, iremos poco a poco confeccionando un listado de términos que no necesiten traducción
+* Listado de 'jerga' informática, como regla general _no traduciremos_ aquellos que usamos tal cúal cuando conversamos en español.
 
 * No traduzcas términos que pertenezcan al SDK de Flutter; Row, Column, ...
+
+Término| Traducción | Observaciones
+--- | --- | ---
+*Scroll ó Scrolling* | _no traducir_ 
+*Tap* | _no traducir_ | Si está dentro de una frase como "... tap the button ...", es aceptable traducirlo como  "... pulsa el botón ..."
+*release* | _no traducir_
+*Hot reload* | _no traducir_
+*Widget* | _no traducir_
+
+
 
