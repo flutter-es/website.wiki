@@ -18,7 +18,8 @@ Término| Traducción | Observaciones
 *Hot reload* | _no traducir_
 *Widget* | _no traducir_
 *Material Design* | _no traducir_
-*framework* | _no traducir
+*framework* | _no traducir_
+*enviroment* | entorno de desarrollo | en el contexto de configuración del mismo
 
 
 
