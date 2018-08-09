@@ -40,7 +40,7 @@
 
 1. Agrega el pull request al proyecto "Proyecto de traducción de flutter"
 
-1. Solicita revisión a otros colaboradores para que les llegue una notificación, durante la revisión te pueden solicitar correcciones, haz commits nuevos sobre la misma rama y súbelos al repositorio para corregirlas.
+1. Solicita revisión al resto de colaboradores para que les llegue una notificación, durante la revisión te pueden solicitar correcciones, haz commits nuevos sobre la misma rama y súbelos al repositorio para corregirlas.
 
 1. Cuando al menos 2 colaboradores hayan aceptado los cambios, se podrá hacer merge a la rama master e integrar la traducción.
 
