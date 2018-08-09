@@ -12,6 +12,8 @@ Puedes unirte a la comunidad hispana de Flutter en:
 
 * Síguenos en twitter [flutterES](https://twitter.com/EsFlutter)
 
+* [Nuestro grupo en facebook](https://web.facebook.com/groups/flutter.dart.spanish/)
+
 
 Esta abierto la incorporación de colaboradores directos, contacta con @twinber en telegram o por mail a [flutter.dev.es@gmail.com](mailto:flutter.dev.es@gmail.com)
 
