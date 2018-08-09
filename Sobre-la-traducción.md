@@ -30,5 +30,7 @@ Término| Traducción | Observaciones
 *staggered* | _no traducir_ | Cuando hace referencia al tipo de animación
 *debug* | _depurar_
 
+**Esta lista se irá actualizando y aumentando periódicamente**
+
 
 
