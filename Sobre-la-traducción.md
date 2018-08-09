@@ -19,7 +19,8 @@ Término| Traducción | Observaciones
 *Widget* | _no traducir_
 *Material Design* | _no traducir_
 *framework* | _no traducir_
-*enviroment* | entorno de desarrollo | en el contexto de configuración del mismo
+*environment* | entorno de desarrollo | en el contexto de configuración del mismo
+*features* | funcionalidades
 
 
 
