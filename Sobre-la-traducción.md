@@ -21,6 +21,9 @@ Término| Traducción | Observaciones
 *framework* | _no traducir_
 *environment* | entorno de desarrollo | en el contexto de configuración del mismo
 *features* | funcionalidades
+*layout* | _no traducir_
+*stateful* | _no traducir_
+*app* | aplicación | Es válido usar app también.
 
 
 
