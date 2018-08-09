@@ -1,9 +1,10 @@
 ## Configuración inicial
 1.  Instálate el repositorio en local y hazlo funcionar:
     1. Asegúrate de tener [Ruby](https://www.ruby-lang.org/en/documentation/installation/) instalado; necesitas la versión 2.4.3 o superior:<br>
+`ruby --version`
     1. Asegúrate de tener [Bundler](http://bundler.io/) instalado; si no se instala así:<br>
 `gem install bundler`
-`ruby --version`
+
     1. Instala todas las dependencias:<br>
 `bundle install`
     * En macOS, si encuentra errores mientras se contruyen las extensiones nativas de Ruby, vea [Instalación de Nokogiri](http://www.nokogiri.org/tutorials/installing_nokogiri.html#mac_os_x) para consejos sobre solución de problemas.
