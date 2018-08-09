@@ -21,9 +21,9 @@
 
 1. Ubícate (sino lo estás) en la rama recién creada.
 
-1. Copia el fichero que vas a traducir dentro de la carpeta es_ES, incluido la carpeta si no está en el ráiz. (En algunos casos también tendrán assets que copiar).
+1. Si has cogido un issue marcado con la etiqueta _traducción_, copia el fichero que vas a traducir dentro de la carpeta es_ES, incluido la carpeta si no está en el ráiz. (En algunos casos también tendrán assets que copiar). Si has cogido un issue marcado con la etiqueta _corrección_ se tratará de un fichero que ya existe en la carpeta es_ES. 
 
-1. Haz las modificaciones en el fichero copiado , siempre dentro de la rama creada.
+1. Haz las modificaciones en el fichero anterior , siempre dentro de la rama creada.
 
 1. Haz `git commit -a -m “traducción de nombre_de_la_rama ...”`.
 
