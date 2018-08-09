@@ -24,7 +24,7 @@ Término| Traducción | Observaciones
 *layout* | _no traducir_
 *stateful* | _no traducir_
 *app* | aplicación | Es válido usar app también.
-*UI* | Interfaz de usuario | Es valido dejarlo como UI sobre todo cuando no hacerlo provoque títulos demasiado largos
+*UI* | Interfaz de usuario | Es válido dejarlo como UI sobre todo cuando no hacerlo provoque títulos demasiado largos
 
 
 
