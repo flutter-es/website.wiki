@@ -4,9 +4,11 @@ Algunos consejos para una mejor traducción
 
 * Instala en tu editor algún plugin de verificación ortográfica en español 
 
-* Listado de 'jerga' informática, como regla general _no traduciremos_ aquellos que usamos tal cúal cuando conversamos en español.
-
 * No traduzcas términos que pertenezcan al SDK de Flutter; Row, Column, ...
+
+* Listado de 'jerga' informática, como regla general _no traduciremos_ aquellos términos que usamos tal cúal cuando conversamos en español.
+
+
 
 Término| Traducción | Observaciones
 --- | --- | ---
