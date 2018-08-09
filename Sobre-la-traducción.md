@@ -19,12 +19,16 @@ Término| Traducción | Observaciones
 *Widget* | _no traducir_
 *Material Design* | _no traducir_
 *framework* | _no traducir_
-*environment* | entorno de desarrollo | en el contexto de configuración del mismo
-*features* | funcionalidades
+*environment* | _entorno de desarrollo_ | en el contexto de configuración del mismo
+*features* | _funcionalidades_
 *layout* | _no traducir_
 *stateful* | _no traducir_
-*app* | aplicación | Es válido usar app también.
-*UI* | Interfaz de usuario | Es válido dejarlo como UI sobre todo cuando no hacerlo provoque títulos demasiado largos
+*app* | _aplicación_ | Es válido usar app también.
+*UI* | _Interfaz de usuario_ | Es válido dejarlo como UI sobre todo cuando no hacerlo provoque títulos demasiado largos
+*standard* | _no traducir_ | Cuando hace referencia al tipo de animación
+*hero* | _no traducir_ | Cuando hace referencia al tipo de animación
+*staggered* | _no traducir_ | Cuando hace referencia al tipo de animación
+*debug* | _depurar_
 
 
 
