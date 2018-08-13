@@ -2,6 +2,8 @@ Algunos consejos para una mejor traducción
 
 * Usa un español neutro, evita usar localismos
 
+* Trata al lector de tú. Ejemplo: _Flutter lets you reuse your ..._ => Flutter te permite reutilizar tu ... 
+
 * Instala en tu editor algún plugin de verificación ortográfica en español 
 
 * No traduzcas términos que pertenezcan al SDK de Flutter; Row, Column, ...
