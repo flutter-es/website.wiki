@@ -32,7 +32,7 @@ Término| Traducción | Observaciones
 *staggered* | _no traducir_ | Cuando hace referencia al tipo de animación
 *debug* | _depurar_
 *cookbook* | _no traducir_ | Es el nombre de un apartado completo de la web y de uso común
-*recipes* | recetas | En las páginas dentro de cookbook
+*recipes* | _recetas_ | En las páginas dentro de cookbook
 
 **Esta lista se irá actualizando y aumentando periódicamente**
 
