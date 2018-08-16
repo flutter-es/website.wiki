@@ -1,0 +1,1 @@
+Puedes ver el progreso actual de la traducción en [Flutter-es](https://flutter-es.firebaseapp.com/)
