@@ -8,9 +8,13 @@ Algunos consejos para una mejor traducción
 
 * No traduzcas términos que pertenezcan al SDK de Flutter; Row, Column, ...
 
+* **Manejo de Anclas**. Cuando se presente un enlace con la marca de ancla `".../#cualquier_texto"`, se debe cambiar el texto del enlace por su correspondiente en español, así por ejemplo: 
+   `[Handling Gestures](/cookbook/#handling-gestures)` ,
+al traducirlo se debe cambiar el ancla de acuerdo con el nombre que aparece en el índice (Cookbook), que para el ejemplo es "Manejando Gestos", quedando así: 
+   `[Manejando Gestos](/cookbook/#manejando-gestos)`.<br><br>
+Debido a que el índice dice "Manejando Gestos", el ancla se convierte en: "manejando-gestos" (letra minúscula y guión para espacios en blanco).  Al probar el ancla dando clic en el enlace, lo redirige hacia la página índice y se ubica directamente en el título "Manejando Gestos" del Cookbook.
+
 * Listado de 'jerga' informática, como regla general _no traduciremos_ aquellos términos que usamos tal cúal cuando conversamos en español.
-
-
 
 Término| Traducción | Observaciones
 --- | --- | ---
