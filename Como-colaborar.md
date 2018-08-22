@@ -9,6 +9,13 @@
 `bundle install`
     * En macOS, si encuentra errores mientras se contruyen las extensiones nativas de Ruby, vea [Instalación de Nokogiri](http://www.nokogiri.org/tutorials/installing_nokogiri.html#mac_os_x) para consejos sobre solución de problemas.
     * En windows si encuentra problemas recomendamos hacer la instalación desde la consola de ubuntu integrada.
+
+1. Instala la herramienta para servir localmente (configurar solo una vez)<br>
+`npm install -g superstatic`
+
+1. (Opcional) Si planeas hacer deploy a un proyecto firebase, instala este paquete (configurar solo una vez)<br>
+`npm install -g firebase-tools`
+ 
 1. Solicita ser colaborador (ver como en [Wiki Home](https://github.com/flutter-es/website/wiki ))
 
 ## Como traducir
@@ -28,8 +35,9 @@
 
 1. Haz `git commit -a -m “traducción de nombre_de_la_rama ...”`.
 
-1. Prueba tus cambios ejecutando el sitio localmente, comprueba también el responsive:<br>
-`bundle exec jekyll serve`
+1. Prueba tus cambios ejecutando el sitio localmente, (comprueba también el responsive) Ejecuta solo uno de estos comandos:<br>
+   * `tool/serve.sh`
+   * `bundle exec jekyll serve --incremental --watch --livereload --port 4002`
 
 1. Antes de darla por terminada, ejecuta el la validación de enlaces:<br>
 `rake checklinks`
